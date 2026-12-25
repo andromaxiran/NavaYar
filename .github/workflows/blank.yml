@@ -20,7 +20,6 @@ jobs:
       KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
       STORE_PASSWORD: ${{ secrets.STORE_PASSWORD }}
       KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
-      KEYSTORE_PATH: ${{ runner.temp }}/navayar-upload-key.jks
 
     steps:
       - name: Report build revision
@@ -42,6 +41,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
+          KEYSTORE_PATH="${RUNNER_TEMP}/navayar-upload-key.jks"
           if [[ -z "${KEYSTORE_BASE64}" || -z "${STORE_PASSWORD}" || -z "${KEY_PASSWORD}" ]]; then
             echo "::error::Signing secrets are missing. Add KEYSTORE_BASE64, STORE_PASSWORD, and KEY_PASSWORD in Settings > Secrets and variables > Actions."
             exit 1
