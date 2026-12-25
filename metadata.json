@@ -1,0 +1,6 @@
+{
+  "name": "نوایار",
+  "description": "استودیو هوش مصنوعی آفلاین ساخت موسیقی سنتی ایرانی با پشتیبانی از تار، سه‌تار، سنتور، نی و تمبک با کوک ربع‌پرده",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

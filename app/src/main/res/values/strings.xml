@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">نوایار</string>
+    <string name="nav_studio">استودیو</string>
+    <string name="nav_library">گنجینه</string>
+    <string name="nav_radif">ردیف و ساز</string>
+    <string name="studio_subtitle">هوش مصنوعی آفلاین موسیقی اصیل ایرانی</string>
+    <string name="action_compose">ساخت قطعه با هوش مصنوعی</string>
+    <string name="action_save">ذخیره در گنجینه</string>
+    <string name="action_export_wav">خروجی صوتی WAV</string>
+    <string name="action_share_wav">اشتراک‌گذاری صوت</string>
+    <string name="poetry_input_label">متن، شعر یا حال‌وهوای قطعه (اختیاری)</string>
+    <string name="poetry_input_hint">بیت شعر فارسی یا حال‌وهوای دلخواه خود را بنویسید تا هوش مصنوعی وزن و حس آن را در ملودی بنوازد...</string>
+    <string name="empty_archive_title">گنجینه آثار شما هنوز خالی است</string>
+    <string name="empty_archive_subtitle">از استودیو اولین قطعه سنتی خود را بسازید و همراه با شعر یا یادداشت دلخواه ذخیره کنید.</string>
+    <string name="share_chooser_title">اشتراک‌گذاری فایل صوتی قطعه</string>
+</resources>
