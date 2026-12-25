@@ -11,12 +11,12 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawing
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.MenuBook
+import androidx.compose.material.icons.automirrored.outlined.MenuBook
 import androidx.compose.material.icons.filled.AutoAwesome
 import androidx.compose.material.icons.filled.LibraryMusic
-import androidx.compose.material.icons.filled.MenuBook
 import androidx.compose.material.icons.outlined.AutoAwesome
 import androidx.compose.material.icons.outlined.LibraryMusic
-import androidx.compose.material.icons.outlined.MenuBook
 import androidx.compose.material3.Icon
 import androidx.compose.material3.NavigationBar
 import androidx.compose.material3.NavigationBarItem
@@ -144,8 +144,8 @@ private fun NavayarRootScreen(
             NavDestination(
                 route = ROUTE_RADIF,
                 labelRes = R.string.nav_radif,
-                selectedIcon = Icons.Filled.MenuBook,
-                unselectedIcon = Icons.Outlined.MenuBook,
+                selectedIcon = Icons.AutoMirrored.Filled.MenuBook,
+                unselectedIcon = Icons.AutoMirrored.Outlined.MenuBook,
                 testTag = "nav_tab_radif"
             )
         )
