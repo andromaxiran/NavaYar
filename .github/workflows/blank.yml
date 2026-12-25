@@ -23,6 +23,9 @@ jobs:
       KEYSTORE_PATH: ${{ runner.temp }}/navayar-upload-key.jks
 
     steps:
+      - name: Report build revision
+        run: echo "Building NavaYar release from commit ${GITHUB_SHA}"
+
       - name: Checkout source
         uses: actions/checkout@v4
 
